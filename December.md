@@ -51,27 +51,28 @@ BPM notes: new sheets — Banyo Queen 120, Huling Sayaw 137; The Best and Sige h
 ## 1. The Best — Tina Turner
 Key of **F**
 
-> Sheet: standard tuning, Key: F, no BPM. Key change up to G for the Sax Solo and last Chorus (written into the chart). The sheet's 4-note chorus riff tabs (F and G versions) are left out; see the .docx.
+> Sheet: standard tuning, Key: F, no BPM. Key change up to G for the Sax Solo and last Chorus (written into the chart). The sheet's 4-note chorus riff tabs (F and G versions) are left out; see the .docx. Verse chord lines (sheet updated 2026-12-04) are tab-spaced on the sheet; placed at the columns Word puts them (Courier New 11pt, 0.5" tab stops). FMAJ7 written as Fmaj7 so it transposes.
 
 **[Intro]**
 
 ```
-F
+F    F6    Fmaj7  F
 ```
 
 **[Verse]**
 
 ```
-  F
+F                 F6          Fmaj7            F - F6 - Fmaj7 - F
 I call you when I need you, my heart's on fire
-    F
+F               F6        Fmaj7       F - F6 - Fmaj7 - F
 You come to me, come to me wild and wired
                  Dm
 When you come to me
-                    A#   A# (ring)
+Dm   Dm7           A#/D   A# (ring)
 Give me everything I need
-          F
+F                 F6          Fmaj7            F - F6 - Fmaj7 - F
 Give me a lifetime of promises and a world of dreams
+F                     F6            Fmaj7           F - F6 - Fmaj7 - F
 Speak the language of love like you know what it means
 
                  Dm
@@ -98,8 +99,9 @@ Tear us apart, baby I would rather be dead
 **[Verse]**
 
 ```
-             F
+F       F6      Fmaj7   F              F6        Fmaj7  F
 In your heart I see the stars of every night and every day
+F       F6      Fmaj7   F              F6        Fmaj7  F
 In your eyes I get lost, I get washed away
         Dm
 Just as long as I'm here in your arms
